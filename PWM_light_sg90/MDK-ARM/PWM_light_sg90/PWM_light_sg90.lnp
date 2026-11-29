@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"pwm_light_sg90\startup_stm32f103xb.o"
+"pwm_light_sg90\main.o"
+"pwm_light_sg90\gpio.o"
+"pwm_light_sg90\tim.o"
+"pwm_light_sg90\stm32f1xx_it.o"
+"pwm_light_sg90\stm32f1xx_hal_msp.o"
+"pwm_light_sg90\stm32f1xx_hal_gpio_ex.o"
+"pwm_light_sg90\stm32f1xx_hal_tim.o"
+"pwm_light_sg90\stm32f1xx_hal_tim_ex.o"
+"pwm_light_sg90\stm32f1xx_hal.o"
+"pwm_light_sg90\stm32f1xx_hal_rcc.o"
+"pwm_light_sg90\stm32f1xx_hal_rcc_ex.o"
+"pwm_light_sg90\stm32f1xx_hal_gpio.o"
+"pwm_light_sg90\stm32f1xx_hal_dma.o"
+"pwm_light_sg90\stm32f1xx_hal_cortex.o"
+"pwm_light_sg90\stm32f1xx_hal_pwr.o"
+"pwm_light_sg90\stm32f1xx_hal_flash.o"
+"pwm_light_sg90\stm32f1xx_hal_flash_ex.o"
+"pwm_light_sg90\stm32f1xx_hal_exti.o"
+"pwm_light_sg90\system_stm32f1xx.o"
+--strict --scatter "PWM_light_sg90\PWM_light_sg90.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "PWM_light_sg90.map" -o PWM_light_sg90\PWM_light_sg90.axf

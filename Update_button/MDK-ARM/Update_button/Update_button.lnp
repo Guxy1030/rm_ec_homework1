@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"update_button\startup_stm32f103xb.o"
+"update_button\main.o"
+"update_button\gpio.o"
+"update_button\tim.o"
+"update_button\stm32f1xx_it.o"
+"update_button\stm32f1xx_hal_msp.o"
+"update_button\stm32f1xx_hal_gpio_ex.o"
+"update_button\stm32f1xx_hal_tim.o"
+"update_button\stm32f1xx_hal_tim_ex.o"
+"update_button\stm32f1xx_hal.o"
+"update_button\stm32f1xx_hal_rcc.o"
+"update_button\stm32f1xx_hal_rcc_ex.o"
+"update_button\stm32f1xx_hal_gpio.o"
+"update_button\stm32f1xx_hal_dma.o"
+"update_button\stm32f1xx_hal_cortex.o"
+"update_button\stm32f1xx_hal_pwr.o"
+"update_button\stm32f1xx_hal_flash.o"
+"update_button\stm32f1xx_hal_flash_ex.o"
+"update_button\stm32f1xx_hal_exti.o"
+"update_button\system_stm32f1xx.o"
+--strict --scatter "Update_button\Update_button.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Update_button.map" -o Update_button\Update_button.axf
