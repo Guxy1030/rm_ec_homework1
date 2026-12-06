@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"usart_char\startup_stm32f103xb.o"
+"usart_char\main.o"
+"usart_char\gpio.o"
+"usart_char\usart.o"
+"usart_char\stm32f1xx_it.o"
+"usart_char\stm32f1xx_hal_msp.o"
+"usart_char\stm32f1xx_hal_gpio_ex.o"
+"usart_char\stm32f1xx_hal_tim.o"
+"usart_char\stm32f1xx_hal_tim_ex.o"
+"usart_char\stm32f1xx_hal_uart.o"
+"usart_char\stm32f1xx_hal.o"
+"usart_char\stm32f1xx_hal_rcc.o"
+"usart_char\stm32f1xx_hal_rcc_ex.o"
+"usart_char\stm32f1xx_hal_gpio.o"
+"usart_char\stm32f1xx_hal_dma.o"
+"usart_char\stm32f1xx_hal_cortex.o"
+"usart_char\stm32f1xx_hal_pwr.o"
+"usart_char\stm32f1xx_hal_flash.o"
+"usart_char\stm32f1xx_hal_flash_ex.o"
+"usart_char\stm32f1xx_hal_exti.o"
+"usart_char\system_stm32f1xx.o"
+"usart_char\find.o"
+--strict --scatter "USART_char\USART_char.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "USART_char.map" -o USART_char\USART_char.axf
