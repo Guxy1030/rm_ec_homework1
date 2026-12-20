@@ -10,3 +10,12 @@
 
 # CubeMX 临时文件
 *.mxproject
+
+# Keil 用户界面文件及中间产物
+*.uvguix.*
+*.crf
+*.map
+*.dep
+*.htm
+*.lnp
+*.iex
