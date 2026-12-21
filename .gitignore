@@ -12,7 +12,6 @@
 *.mxproject
 
 # Keil 用户界面文件及中间产物
-*.uvguix.*
 *.crf
 *.map
 *.dep
