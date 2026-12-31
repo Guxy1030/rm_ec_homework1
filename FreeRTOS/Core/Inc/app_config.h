@@ -1,0 +1,19 @@
+#ifndef __APP_CONFIG_H__
+#define __APP_CONFIG_H__
+
+#define ANGLE_MAX 180U
+#define ADC_MAX 4095U
+#define FILTER_OLD 3U
+#define FILTER_DIV 4U
+#define KEY_DEBOUNCE_CNT 2U
+#define INPUT_PERIOD_MS 10U
+#define _SERVO_PERIOD_MS 20U
+#define LED_PERIOD_MS 10U
+#define LED_WAIT_HALFTICKS 50U
+#define LED_AUTO_HALFTICKS 10U
+#define SERVO_CCR_MIN 500U
+#define SERVO_CCR_MAX 2500U
+#define SERVO_STEP 3.0F
+
+#endif
+
