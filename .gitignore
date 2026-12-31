@@ -1,7 +1,7 @@
 # Keil 编译产物与缓存
 */MDK-ARM/Debug/
 *.uvoptx
-*.uvgui.*
+*.uvguix.*
 *.axf
 *.hex
 *.o
